@@ -1,0 +1,8 @@
+{
+  "name": "MMM-VitalSigns",
+  "version": "1.0.0",
+  "description": "Módulo para mostrar temperatura corporal y frecuencia cardíaca.",
+  "main": "MMM-VitalSigns.js",
+  "author": "Rene Lopez Medina",
+  "dependencies": {}
+}

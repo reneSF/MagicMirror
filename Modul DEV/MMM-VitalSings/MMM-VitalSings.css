@@ -1,0 +1,21 @@
+.vitals-container {
+  font-size: 28px;
+  color: #00e5ff;
+  text-align: center;
+  padding: 10px;
+}
+
+.vital-item {
+  margin-bottom: 10px;
+}
+
+.label {
+  font-weight: 600;
+  color: #ffffffaa;
+}
+
+.value {
+  font-weight: bold;
+  margin-left: 10px;
+  color: #00ffff;
+}
